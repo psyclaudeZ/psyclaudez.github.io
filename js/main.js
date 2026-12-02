@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const writingSection = document.getElementById("writing-section");
   let currentView = VIEW_STATES.ABOUT;
 
-  writingLink.addEventListener("click", (e) => {
+  writingLink?.addEventListener("click", (e) => {
     e.preventDefault();
     showWritingList();
   });
